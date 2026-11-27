@@ -1,0 +1,200 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4ff;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #4b35a5;
+    text-align: center;
+}
+
+h2 {
+    color: #273c75;
+}
+
+.search-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.internship-card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #6545c5;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+button {
+    background-color: #6545c5;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    color: #555;
+    margin-top: 30px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 1000;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.modal-content h2 {
+    margin-top: 20px;
+}
+
+.modal-content label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+.modal-content textarea {
+    resize: vertical;
+}
+
+.modal-content button[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#applicationMessage {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .search-section {
+        padding: 15px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 8px 0;
+    }
+
+    .internship-card {
+        padding: 15px;
+    }
+
+    .modal-content {
+        width: 90%;
+        max-height: 85vh;
+        overflow-y: auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+}
+
+/* Tablet Responsive Design */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .internship-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .internship-card {
+        margin: 0;
+    }
+
+    .search-section input,
+    .search-section select {
+        max-width: 100%;
+    }
+
+}
+
+/* Desktop Responsive Design */
+
+@media (min-width: 1025px) {
+
+    body {
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .internship-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .internship-card {
+        margin: 0;
+    }
+
+}

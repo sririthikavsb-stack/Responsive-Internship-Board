@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Internship Board</h1>
+        <p>Find the right internship for your future</p>
+    </header>
+
+    <main>
+
+        <section class="search-section">
+            <h2>Explore Internships</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search internships..."
+                aria-label="Search internships"
+            >
+
+            <select id="domainFilter" aria-label="Filter by domain">
+                <option value="">All Domains</option>
+                <option value="Full Stack Development">Full Stack Development</option>
+                <option value="UI/UX">UI/UX</option>
+                <option value="Data Analytics">Data Analytics</option>
+                <option value="Cyber Security">Cyber Security</option>
+            </select>
+
+            <select id="modeFilter" aria-label="Filter by work mode">
+                <option value="">All Work Modes</option>
+                <option value="Remote">Remote</option>
+                <option value="Hybrid">Hybrid</option>
+                <option value="On-site">On-site</option>
+            </select>
+
+        </section>
+
+        <section>
+            <h2>Available Internships</h2>
+            <div id="internshipList" class="internship-list"></div>
+        </section>
+
+        <!-- Internship Details Modal -->
+
+        <div id="detailsModal" class="modal" hidden
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="modalTitle">
+
+            <div class="modal-content">
+
+                <button id="closeModal" class="close-btn"
+                        type="button"
+                        aria-label="Close internship details">X</button>
+
+                <h2 id="modalTitle">Internship Details</h2>
+
+                <div id="modalDetails"></div>
+
+                <button id="applyButton" type="button">Apply Now</button>
+
+            </div>
+        </div>
+
+        <!-- Application Form Modal -->
+
+        <div id="applicationModal" class="modal" hidden
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="applicationTitle">
+
+            <div class="modal-content">
+
+                <button id="closeApplication" class="close-btn"
+                        type="button"
+                        aria-label="Close application form">X</button>
+
+                <h2 id="applicationTitle">Internship Application</h2>
+
+                <form id="applicationForm">
+
+                    <label for="applicantName">Full Name</label>
+                    <input type="text" id="applicantName" required>
+
+                    <label for="applicantEmail">Email Address</label>
+                    <input type="email" id="applicantEmail" required>
+
+                    <label for="applicantPhone">Phone Number</label>
+                    <input type="tel" id="applicantPhone" required>
+
+                    <label for="motivation">Why do you want this internship?</label>
+                    <textarea id="motivation" rows="4" required></textarea>
+
+                    <button type="submit">Submit Application</button>
+
+                </form>
+
+                <p id="applicationMessage"></p>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>2026 Internship Board</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
